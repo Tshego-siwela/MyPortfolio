@@ -14,13 +14,18 @@
     <div class="logo">
         <h2>KS</h2>
     </div>
-
-    <div class="nav-links">
+ <!--Hamburger button-->
+ <button class="menu-toggle" id="menu-toggle"
+            aria-label="open navigation menu"
+            aria-expanded="false">
+            ☰
+        </button>
+    <div class="nav-links" id="nav-links">
      <a href="#about">About</a>
      <a href="#education">Education</a>
      <a href="#skills">Skills</a>
      <a href="#projects">Projects</a>
-     <a href="#contacts">Contacts</a>
+     <a href="#contact">Contact</a>
     </div>
  </nav>
 
@@ -31,7 +36,7 @@
     <h1>Karabo Siwela</h1>
     <h2>I am a Computer Science Graduate</h2>
     <p class="hero-description">
-        I have an interest in software developement,
+        I have an interest in software development,
         Cloud computing and cybersecurity.
         I enjoy learning new technologies and building 
         practical solutions.
@@ -146,10 +151,10 @@
         </section>
        <!--projects section-->
         <section id="projects" class="projects-section">
-         <div class="sectiong-heading">
+         <div class="section-heading">
             <p class="section-label">My Work</p>
             <h2 >My Projects</h2>
-             <p class="projects-intro">
+             <p class="project-intro">
                 A selection of projects that demonstrate my
                 programming skills and practical learning.
              </p>
@@ -157,28 +162,34 @@
          <div class="projects-grid">
 
             <!--project 1-->
-            <div class="project-card">
-                <div class="project-content">
-                    <p class="project-category">
-                        JAVA DEVELOPMENT
-                        <h3>Job Application Tracker</h3>
-                        <p class="Project-description">
-                            A Java application designed to help users
-                            organise and track their job applications,
-                            monitor application progress and manage
-                            important information.
-                        </p>
-                        <div class="technology-list">
-                            <span> JAVA</span>
-                            <span>Spring Boot</span>
-                            <span>SQL </span>
-                        </div>
+<div class="project-card">
+    <div class="project-content">
 
-                        <p class="project-status">Status: In Progress</p>
+        <p class="project-category">
+            JAVA DEVELOPMENT
+        </p>
 
-                    </p>
-                </div>
-            </div>
+        <h3>Job Application Tracker</h3>
+
+        <p class="project-description">
+            A Java application designed to help users
+            organise and track their job applications,
+            monitor application progress and manage
+            important information.
+        </p>
+
+        <div class="technology-list">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>SQL</span>
+        </div>
+
+        <p class="project-status">
+            Status: In Progress
+        </p>
+
+    </div>
+</div>
             <!-- Project 2-->
              <div class="project-card">
                 <div class="project-content">
@@ -214,7 +225,12 @@
             <div class="contact-card">
                 <div class="contact-item">
                     <h3>Email</h3>
-                    <p>Karabo.siwela@gmail.com</p>
+                    <a href="mailto:Karabo.siwela@gmail.com">
+                     <p>Karabo.siwela@gmail.com
+                     </a>
+                    </p>
+                  
+                   
                 </div>
 
             <div class="contact-item">
@@ -233,7 +249,7 @@
                 <p>
                     <a href="https://www.linkedin.com/in/karabo-siwela-51b482202/"
                     target="_blank"
-                    rel="noopener norefferrer">
+                    rel="noopener noreferrer">
                     Connect with me on LinkedIn
                 </a>
                 </p>

@@ -74,7 +74,7 @@ body{
 .hero h2{
     color: #a9bedc;
     font-size:24px;
-    margin:20px;
+    margin:20px 0;
 }
 
 .hero-description{
@@ -91,7 +91,7 @@ body{
     gap:15px;
 }
 
-.btn_Project
+.btn_Project,
 .btn_Contact{
     display: inline-block;
     padding:13px 22px;
@@ -106,7 +106,7 @@ body{
 }
 
 .btn_Contact{
-    border-radius: 1px solid whie;
+    border: 1px solid white;
     color: white;
 }
 /*Main content*/
@@ -278,7 +278,7 @@ section h2
     border-radius: 8px;
     border: 1px solid #e1e6ed;
     overflow: hidden;
-    transition: transform 0.2s,box-shadowing 0.3s;
+    transition: transform 0.2s,box-shadow 0.3s;
 }
 
 .project-card:hover{
@@ -366,7 +366,7 @@ section h2
 }
 
 
-.contact-item p
+.contact-item p,
 .contact-item a{
     color: #526071;
     text-decoration: none;
@@ -376,3 +376,78 @@ section h2
     color: #438ce5;
     text-decoration: underline;
 }
+
+/* mobile navigation button*/
+.menu-toggle{
+    display: none;
+    background-color: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/*mobile navigation*/
+
+@media(max-width:768px){
+    .menu-toggle{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+}
+
+/*resppnsive design*/
+
+@media (max-width: 768px)
+{
+    .Navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        }
+
+    .hero
+    {
+        padding: 50px 6%;
+        min-height: auto;
+    }
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero h2{
+        font-size: 20px;
+    }
+
+    .hero-buttons{
+        flex-wrap: wrap;
+    }
+
+   .skills-grid,
+.projects-grid,
+.contact-card {
+    grid-template-columns: 1fr;
+}
+
+.main{
+    padding: 30px 5%;
+}
+}
+
